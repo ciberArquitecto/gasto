@@ -1,17 +1,8 @@
 import 'package:flutter/material.dart';
+import 'model/gasto.dart';
 
 void main() {
   runApp(const MyApp());
-}
-
-class Gasto {
-  final DateTime mes;
-  final double importe;
-
-  Gasto({
-    required this.mes,
-    required this.importe,
-  });
 }
 
 class MyApp extends StatelessWidget {
